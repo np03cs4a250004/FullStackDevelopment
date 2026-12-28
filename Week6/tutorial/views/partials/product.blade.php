@@ -1,0 +1,1 @@
+@include('partials.product', ['product' => $product])

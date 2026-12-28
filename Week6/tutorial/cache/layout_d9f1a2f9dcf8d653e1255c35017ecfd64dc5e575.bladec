@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<?php echo $this->runChild('partials.header'); ?>
+<body>
+<main>
+<?php echo $this->yieldContent('content'); ?>
+</main>
+<?php echo $this->runChild('partials.footer'); ?>
+</body>
+</html>
